@@ -1,0 +1,15 @@
+# GitHub Pages Configuration
+title: AI Device Diagnosis
+description: AI-powered equipment fault diagnosis tool
+
+# 设置主页为隐私政策
+permalink: /privacy-policy.html
+
+# 排除文件
+exclude:
+  - AppStore-Metadata.md
+  - Architecture.md
+  - DevelopmentProgress.md
+  - InteractionDesign.md
+  - PRD.md
+  - Upgrade-Roadmap.md
